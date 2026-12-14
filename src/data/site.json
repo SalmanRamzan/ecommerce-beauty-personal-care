@@ -1,0 +1,255 @@
+{
+  "folder": "BeautyPersonalCare",
+  "slug": "beauty-personal-care",
+  "brand": "MIRA",
+  "niche": "Beauty & personal care",
+  "slogan": "A softer kind of ritual.",
+  "line": "Thoughtful essentials for skin, body, and the space between.",
+  "about": "Mira is a fictional beauty studio focused on clear routines, gentle formulas, and moments of calm.",
+  "tone": "soft",
+  "colors": [
+    "#faf1ee",
+    "#39242c",
+    "#b36a7b",
+    "#eddbdd"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Cleansers",
+      "slug": "cleansers",
+      "image": "/media/category-0.svg",
+      "description": "Explore our cleansers edit."
+    },
+    {
+      "name": "Serums",
+      "slug": "serums",
+      "image": "/media/category-1.svg",
+      "description": "Explore our serums edit."
+    },
+    {
+      "name": "Moisturisers",
+      "slug": "moisturisers",
+      "image": "/media/category-2.svg",
+      "description": "Explore our moisturisers edit."
+    },
+    {
+      "name": "Makeup",
+      "slug": "makeup",
+      "image": "/media/category-3.svg",
+      "description": "Explore our makeup edit."
+    },
+    {
+      "name": "Body Care",
+      "slug": "body-care",
+      "image": "/media/category-4.svg",
+      "description": "Explore our body care edit."
+    },
+    {
+      "name": "Fragrance",
+      "slug": "fragrance",
+      "image": "/media/category-5.svg",
+      "description": "Explore our fragrance edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Soft Start Gel Cleanser",
+      "slug": "soft-start-gel-cleanser",
+      "category": "cleansers",
+      "price": 28,
+      "oldPrice": 34,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered soft start gel cleanser for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Calm Balm Cleanse",
+      "slug": "calm-balm-cleanse",
+      "category": "cleansers",
+      "price": 32,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered calm balm cleanse for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Morning Dew Serum",
+      "slug": "morning-dew-serum",
+      "category": "serums",
+      "price": 42,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered morning dew serum for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Night Repair Drops",
+      "slug": "night-repair-drops",
+      "category": "serums",
+      "price": 48,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered night repair drops for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Barrier Cloud Cream",
+      "slug": "barrier-cloud-cream",
+      "category": "moisturisers",
+      "price": 36,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered barrier cloud cream for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Daily Water Cream",
+      "slug": "daily-water-cream",
+      "category": "moisturisers",
+      "price": 34,
+      "oldPrice": 41,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered daily water cream for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Skin Tint Veil",
+      "slug": "skin-tint-veil",
+      "category": "makeup",
+      "price": 38,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered skin tint veil for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Soft Colour Blush",
+      "slug": "soft-colour-blush",
+      "category": "makeup",
+      "price": 26,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered soft colour blush for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Body Wash",
+      "slug": "everyday-body-wash",
+      "category": "body-care",
+      "price": 24,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered everyday body wash for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Silk Body Lotion",
+      "slug": "silk-body-lotion",
+      "category": "body-care",
+      "price": 30,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered silk body lotion for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "After Rain Mist",
+      "slug": "after-rain-mist",
+      "category": "fragrance",
+      "price": 52,
+      "oldPrice": 62,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered after rain mist for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Skin Scent Eau de Parfum",
+      "slug": "skin-scent-eau-de-parfum",
+      "category": "fragrance",
+      "price": 68,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered skin scent eau de parfum for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
